@@ -1,0 +1,109 @@
+{
+  "app": {
+    "name": "Gates of Olympus™️",
+    "category": "Игры",
+    "age_rating": "18+",
+    "author": "SuperлSoft",
+    "icon": "./GatesofOlympus_files/31.png",
+    "rating": {
+      "average_score": 4.9,
+      "total_reviews": 10
+    },
+    "installs": 1000,
+    "size": "12.1 MB",
+    "banners": [
+      "./GatesofOlympus_files/31.1.jpg",
+      "./GatesofOlympus_files/31.2.jpg",
+      "./GatesofOlympus_files/31.3.jpg"
+    ],
+    "description": "Gates of Olympus: ⚡️ Врата Олимпа открыты! Отправляйся в захватывающее путешествие на вершину Олимпа и выигрывай огромные призы! 🏆 Что тебя ждет? ⚡ Уникальная игра с захватывающей графикой и спецэффектами! 💰 Шанс выиграть огромный джекпот! 🎁 125% бонус на первый депозит + 250 бесплатных вращений! 🎲 Простая и увлекательная игра, доступная в любое время! ⚡️ Боги Олимпа помогут тебе в твоей игре! Не упусти свой шанс стать победителем! 🚀 Скачай Gates of Olympus прямо сейчас!"
+  },
+  "reviews": {
+    "total_reviews": 10,
+    "ratings_breakdown": {
+      "5_star": 10,
+      "4_star": 0,
+      "3_star": 0,
+      "2_star": 0,
+      "1_star": 0
+    },
+    "user_reviews": [
+      {
+        "user_avatar": "./GatesofOlympus_files/F1OwYVWK-Ik.png",
+        "user_name": "Tair Erkinev",
+        "user_rating": 5,
+        "review_date": "01.08.24",
+        "review_text": "Жақсы ойластырылған, қызықты механикасы және жеңіске жетудің көптеген мүмкіндіктері бар. Барлық слот сүйер қауымға ұсынамын! Әр айналымнан толқу мен қуануды сезініңіз!"
+      },
+      {
+        "user_avatar": "./GatesofOlympus_files/udT1EcUcATz.png",
+        "user_name": "Adil Fauskeov",
+        "user_rating": 5,
+        "review_date": "03.08.24",
+        "review_text": "Керемет! Үлкен жүлделерді ұтып алу мүмкіндігі толқытады. Өте қызықты және тартымды! Ойынды рахаттанып ойнаңыз және әр айналымнан ләззат алыңыз!"
+      },
+      {
+        "user_avatar": "./GatesofOlympus_files/L214k85UHtv.png",
+        "user_name": "Dauren Maulenov",
+        "user_rating": 4,
+        "review_date": "05.08.24",
+        "review_text": "Өте керемет, тамаша графикасымен. Уақытты өткізу және ләззат алу үшін тамаша әдіс! Ойынан ерекше эмоциялар мен қанағат сезімін алыңыз!"
+      },
+      {
+        "user_avatar": "./GatesofOlympus_files/zGzK7OHrlS6.png",
+        "user_name": "Baltabek Askarev",
+        "user_rating": 5,
+        "review_date": "08.08.24",
+        "review_text": "Бірінші минуттардан баурап алады, графикасы мен дыбысы ең жоғары деңгейде. Қиын күннен кейін демалу үшін мінсіз! Әр айналымнан ләззат алыңыз!"
+      },
+      {
+        "user_avatar": "./GatesofOlympus_files/9ESxI1hzyXN.png",
+        "user_name": "Arman Daniyarov",
+        "user_rating": 5,
+        "review_date": "10.08.24",
+        "review_text": "Тамаша! Барлығы мұқият ойластырылған, ойнау - бір ғанибет. Жұмыстан кейін демалудың керемет әдісі! Әр айналымнан керемет ләззат пен толқуды алыңыз!"
+      },
+      {
+        "user_avatar": "./GatesofOlympus_files/8ez5oIR8s_Z.png",
+        "user_name": "Iliyas Dastanov",
+        "user_rating": 5,
+        "review_date": "12.08.24",
+        "review_text": "Өте жақсы қолданба. Казино екі рет айналады. Маған бұл өте ұнайды. Мен ақша тауып жатырмын. мен көбейтемін. Ал мен оны еш қиындықсыз шығарамын. Бұл түтікпейді. Баяулатпайды. Барлығы өте керемет"
+      },
+      {
+        "user_avatar": "./GatesofOlympus_files/5eCo8XN1am8.png",
+        "user_name": "Kairat Aidosov",
+        "user_rating": 5,
+        "review_date": "15.08.24",
+        "review_text": "Мен жақында смартфоныма Plinko жүктеп алдым. Маған бұл өте ұнайды. Қанша рет ойнасам да, қарада. Менде графикаға, ойын ойнауға немесе слоттардың жұмысына қатысты бірде-бір түсініктеме жоқ. Слоттардың барлығы өте жылдам, жарқын және түрлі-түсті."
+      },
+      {
+        "user_avatar": "./GatesofOlympus_files/bX0Tdgyzrl0.png",
+        "user_name": "Erkin Alibekov",
+        "user_rating": 4,
+        "review_date": "16.08.24",
+        "review_text": "Тамаша Plinko казино қолданбасы. Маған осы қолданбаны ұсынған досымның арқасында мұндай ойындарға көптен бері қызыққанмын. Тамаша графика және интуитивті басқару элементтері."
+      },
+      {
+        "user_avatar": "./GatesofOlympus_files/5XXP_h7kP-u.png",
+        "user_name": "Nurlan Daurenev",
+        "user_rating": 5,
+        "review_date": "18.08.24",
+        "review_text": "Әзірлеушілерге жарайсың, қолданба жақсы, мен оны бірінші рет қолданып отырған жоқпын, оны пайдалану өте оңай, ол керемет жұмыс істейді және қатып қалмайды, барлық функциялар түсінікті және дизайны керемет."
+      },
+      {
+        "user_avatar": "./GatesofOlympus_files/e0YSm8QFgvn.png",
+        "user_name": "Marat Amirev",
+        "user_rating": 5,
+        "review_date": "20.08.24",
+        "review_text": "Керемет қосымша, көптеген керемет ойындарды ұтып алуға болады. Мен өзім көп ойнадым және жеңдім, мен сізге кеңес беремін, маған сеніңіз, сіз оны қалыпты түрде көтеріп, тез шығара аласыз."
+      }
+    ]
+  },
+  "developer_contact": {
+    "website": "http://supersoft.com/",
+    "email": "apps@bagelcode.com",
+    "address": "16F, Dongwoo Bldg, 328, Teheran-ro, Gangnam-gu, Seoul, 06212, Rep. of KOREA",
+    "privacy_policy": "http://supersoft.com/policy.html"
+  }
+} 
